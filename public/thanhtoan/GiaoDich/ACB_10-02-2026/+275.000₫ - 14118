@@ -1,0 +1,17 @@
+{
+    "amount": 275000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14118,
+    "description": "MBVCB.12971730698.6041BFTVG2GTE1I7.Nhat Long chuyen khoan nhanh qua Zalo.CT tu 0071000694571 NGUYEN NAM toi 15873021 LE VAN KHANH tai ACB GD 6041BFTVG2GTE1I7 100226-11:05:17",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770696317000,
+    "effectiveDate": 1770656400000
+}

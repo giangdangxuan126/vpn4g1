@@ -1,0 +1,17 @@
+{
+    "amount": 15000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14112,
+    "description": "ZP260410171835 260210001055727 QR DVDEV753 GD 6041IBT1iJ2YX16W 100226-10:13:58",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770693238000,
+    "effectiveDate": 1770656400000
+}

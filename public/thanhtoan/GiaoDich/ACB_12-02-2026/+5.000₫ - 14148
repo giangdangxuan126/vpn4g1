@@ -1,0 +1,17 @@
+{
+    "amount": 5000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "LE VAN KHANH",
+    "transactionNumber": 14148,
+    "description": "118083172514-01672014741-kncore14",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770829200000,
+    "accountOwner": null,
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770886634000,
+    "effectiveDate": 1770829200000
+}

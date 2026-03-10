@@ -1,0 +1,17 @@
+{
+    "amount": 82400,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "Nguyen Duc Manh",
+    "transactionNumber": 14157,
+    "description": "1847387-120226-20:42:10 6043ASCBJ2FZ7TXI",
+    "bankName": "PVcomBank - NH TMCP Dai Chung Viet Nam",
+    "isOnline": true,
+    "postingDate": 1770915600000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770903731000,
+    "effectiveDate": 1770915600000
+}

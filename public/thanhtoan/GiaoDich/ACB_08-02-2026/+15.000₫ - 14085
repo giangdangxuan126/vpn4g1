@@ -1,0 +1,17 @@
+{
+    "amount": 15000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14085,
+    "description": "ZP260390500813 260208002796463 Giap dung Zalopay chuyen tien GD 6039IBT1iJ22BZJ5 080226-17:29:10",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770570000000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770546550000,
+    "effectiveDate": 1770570000000
+}

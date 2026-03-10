@@ -1,0 +1,17 @@
+{
+    "amount": 10000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14116,
+    "description": "MBVCB.12971509056.6041BFTVG2GTUZGV.LE VINH TUAN DI chuyen tien.CT tu 7866982097 LE VINH TUAN DI toi 15873021 LE VAN KHANH tai ACB GD 6041BFTVG2GTUZGV 100226-10:52:36",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770695556000,
+    "effectiveDate": 1770656400000
+}

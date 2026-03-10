@@ -1,0 +1,17 @@
+{
+    "amount": 80000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "Nguyen Thi Ngoc Trang",
+    "transactionNumber": 14078,
+    "description": "LE VAN KHANH CHUYEN KHOAN-080226-09:35:30 6039ASCBJ2F2WMV6",
+    "bankName": "Agribank - NH Nong Nghiep va Phat trien Nong thon Viet Nam",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770518131000,
+    "effectiveDate": 1770570000000
+}

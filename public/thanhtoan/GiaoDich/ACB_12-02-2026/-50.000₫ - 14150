@@ -1,0 +1,17 @@
+{
+    "amount": 50000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "TRAN THANH NHA",
+    "transactionNumber": 14150,
+    "description": "LE VAN KHANH chuyen tien-120226-17:32:04 6043ASCBJ2FZTABC",
+    "bankName": "MB Bank - NH TMCP Quan Doi",
+    "isOnline": true,
+    "postingDate": 1770829200000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770892325000,
+    "effectiveDate": 1770829200000
+}

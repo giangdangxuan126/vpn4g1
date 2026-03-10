@@ -1,0 +1,17 @@
+{
+    "amount": 400000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "NGUYEN VAN DUONG",
+    "transactionNumber": 14153,
+    "description": "IB zalo0369222302 3512275",
+    "bankName": "ACB - NH TMCP A Chau",
+    "isOnline": true,
+    "postingDate": 1770915600000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770897690000,
+    "effectiveDate": 1770915600000
+}

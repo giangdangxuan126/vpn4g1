@@ -1,0 +1,17 @@
+{
+    "amount": 760000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "ZALOPAY_LUU HUYNH PHUC NGAN",
+    "transactionNumber": 14091,
+    "description": "LE VAN KHANH CHUYEN KHOAN-080226-23:06:21 6039ASCBJ2FYRLKW",
+    "bankName": "BVBank - NH TMCP Ban Viet",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770566781000,
+    "effectiveDate": 1770570000000
+}

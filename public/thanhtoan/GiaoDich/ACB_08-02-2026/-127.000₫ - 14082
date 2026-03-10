@@ -1,0 +1,17 @@
+{
+    "amount": 127000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "DANG NGOC QUY",
+    "transactionNumber": 14082,
+    "description": "Thanhtoan 1822138-080226-12:56:21 6039ASCBJ2F25NTY",
+    "bankName": "Vietcombank - NH TMCP Ngoai Thuong",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770530181000,
+    "effectiveDate": 1770570000000
+}

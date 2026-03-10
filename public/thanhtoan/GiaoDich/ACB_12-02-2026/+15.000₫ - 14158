@@ -1,0 +1,17 @@
+{
+    "amount": 15000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14158,
+    "description": "SHOPEEPAY CHUYEN TIEN 2021949986016051200 Scan QR QR DVDEV762 GD 6043IBT1d1W2UVW7 120226-21:10:18",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770915600000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770905419000,
+    "effectiveDate": 1770915600000
+}

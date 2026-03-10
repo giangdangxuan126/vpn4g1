@@ -1,0 +1,17 @@
+{
+    "amount": 160000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "NGUYEN VAN PHAT LOC",
+    "transactionNumber": 14097,
+    "description": "khach hang loc barbershop-090226-15:43:22 6040ASCBJ2FA2KNJ",
+    "bankName": "BIDV - NH TMCP Dau tu va Phat trien Viet Nam",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770626604000,
+    "effectiveDate": 1770570000000
+}

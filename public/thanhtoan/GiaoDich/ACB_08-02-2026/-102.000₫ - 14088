@@ -1,0 +1,17 @@
+{
+    "amount": 102000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "DOAN ANH VU",
+    "transactionNumber": 14088,
+    "description": "Khanh chuyen khoan nhanh qua Zalo-080226-19:31:08 6039ASCBJ2FL5L7K",
+    "bankName": "Sacombank - NH TMCP Sai Gon Thuong Tin",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770553869000,
+    "effectiveDate": 1770570000000
+}

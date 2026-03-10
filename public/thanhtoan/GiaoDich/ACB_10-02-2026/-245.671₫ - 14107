@@ -1,0 +1,17 @@
+{
+    "amount": 245671,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14107,
+    "description": "4293xx9053 LE VAN KHANH GD tai SPACESHIP.COM* IKW0J trace 011649 Auth 458226 ST 235671VND - 08/02/2026002804 ARN 24011346039100113485319",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770662314000,
+    "effectiveDate": 1770656400000
+}

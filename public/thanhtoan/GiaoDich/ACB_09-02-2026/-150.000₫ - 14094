@@ -1,0 +1,17 @@
+{
+    "amount": 150000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "NGUYEN THI THAY",
+    "transactionNumber": 14094,
+    "description": "1827017-090226-10:01:14 6040ASCBJ2FQL7EC",
+    "bankName": "Techcombank - NH TMCP Ky Thuong Viet Nam",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770606075000,
+    "effectiveDate": 1770570000000
+}

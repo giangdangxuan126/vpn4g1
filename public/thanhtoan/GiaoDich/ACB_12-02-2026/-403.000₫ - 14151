@@ -1,0 +1,17 @@
+{
+    "amount": 403000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "HUYNH DUY KHANH",
+    "transactionNumber": 14151,
+    "description": "Khanh chuyen khoan nhanh qua Zalo-120226-17:57:09 9fZQ218449",
+    "bankName": "Vietcombank - NH TMCP Ngoai Thuong",
+    "isOnline": true,
+    "postingDate": 1770829200000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770893831000,
+    "effectiveDate": 1770829200000
+}

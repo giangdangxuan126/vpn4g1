@@ -1,0 +1,17 @@
+{
+    "amount": 20000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14100,
+    "description": "NAP TIEN VAO VI ZALOPAY 0397333616 NAP TIEN CHO GIAO DICH ZP7CL2GKDUGC - 09022026 20:35:14 GKDUGC",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770644114000,
+    "effectiveDate": 1770656400000
+}

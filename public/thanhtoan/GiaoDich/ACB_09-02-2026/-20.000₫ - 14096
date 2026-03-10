@@ -1,0 +1,17 @@
+{
+    "amount": 20000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "MOMO_VO VAN KIEN",
+    "transactionNumber": 14096,
+    "description": "Khanh chuyen khoan nhanh qua Zalo-090226-12:24:22 6040ASCBJ2FQUD9C",
+    "bankName": "BVBank - NH TMCP Ban Viet",
+    "isOnline": true,
+    "postingDate": 1770570000000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770614662000,
+    "effectiveDate": 1770570000000
+}

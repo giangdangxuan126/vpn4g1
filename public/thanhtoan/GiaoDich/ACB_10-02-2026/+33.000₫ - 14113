@@ -1,0 +1,17 @@
+{
+    "amount": 33000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "",
+    "transactionNumber": 14113,
+    "description": "MUATIMM8SW12 GD 6041IBT1d1Q8ADKB 100226-10:14:29",
+    "bankName": "",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": "ADMIN USER",
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770693271000,
+    "effectiveDate": 1770656400000
+}

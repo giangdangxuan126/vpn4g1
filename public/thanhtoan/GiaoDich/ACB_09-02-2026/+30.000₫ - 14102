@@ -1,0 +1,17 @@
+{
+    "amount": 30000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "LE VAN KHANH",
+    "transactionNumber": 14102,
+    "description": "IB apifast1512",
+    "bankName": "ACB - NH TMCP A Chau",
+    "isOnline": false,
+    "postingDate": 1770656400000,
+    "accountOwner": null,
+    "type": "IN",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770646840000,
+    "effectiveDate": 1770656400000
+}

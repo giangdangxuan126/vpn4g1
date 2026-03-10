@@ -1,0 +1,17 @@
+{
+    "amount": 20000,
+    "accountName": "TKTT TRUC TUYEN KHTN (CN) VND",
+    "receiverName": "NGUYEN NGOC GIAU",
+    "transactionNumber": 14114,
+    "description": "Khanh chuyen khoan nhanh qua Zalo-100226-10:24:50 0014396932",
+    "bankName": "MoMo - Cong Ty Co Phan Dich Vu Di Dong Truc Tuyen",
+    "isOnline": true,
+    "postingDate": 1770656400000,
+    "accountOwner": null,
+    "type": "OUT",
+    "receiverAccountNumber": "",
+    "currency": "VND",
+    "account": 15873021,
+    "activeDatetime": 1770693892000,
+    "effectiveDate": 1770656400000
+}
